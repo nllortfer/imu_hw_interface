@@ -1,0 +1,2 @@
+imu_hw_interface:
+  launch: "imu_hw_interface imu.launch.py"
